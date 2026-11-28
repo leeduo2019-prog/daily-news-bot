@@ -1,24 +1,24 @@
 ### 📰 每日新闻聚合 - 2026-11-28
-> 生成时间: 08:40 (北京时间)
+> 生成时间: 17:55 (北京时间)
 
 **🌍 国际大事**
-- [Spanish PM and rivals rally supporters in final pitch for votes](https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss)
-- [Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC](https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss)
-- [Eight killed in Peruvian military helicopter crash](https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss)
-- ['Poison seller' Kenneth Law apologises in court to the families of his victims](https://www.bbc.co.uk/news/articles/cmx2898wq2qjo?at_medium=RSS&at_campaign=rss)
-- [Sudanese launch clean-up drive as rubbish overwhelms Khartoum streets](https://www.aljazeera.com/news/2026/11/28/sudanese-launch-clean-up-drive-as-garbage-overwhelms-khartoum-streets?traffic_source=rss)
-- [UN’s Albanese leaves Costa Rica airport after constitutional court verdict](https://www.aljazeera.com/news/2026/11/28/uns-albanese-leaves-costa-rica-airport-after-constitutional-court-verdict?traffic_source=rss)
+- [Argentina's bid to stop Falklands oil drilling rejected](https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss)
+- [Dozens killed in Myanmar military strikes on wedding venue and school](https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss)
+- [Two staff killed in Israeli strike on Gaza medical clinic, MSF says](https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss)
+- [OpenAI counter-sues Apple over alleged theft of trade secrets](https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss)
+- [Dozens reported killed in series of Myanmar air attacks](https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss)
+- [Pakistan vs Sri Lanka: ACC Men’s Asia Cup Rising Stars 2026 – teams, start time](https://www.aljazeera.com/sports/2026/11/28/pakistan-vs-sri-lanka-acc-mens-asia-cup-rising-stars-2026-teams-start?traffic_source=rss)
 
 **💻 科技前沿**
-- [亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛](https://www.qbitai.com/2026/11/513428.html)
-- [人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了](https://www.qbitai.com/2026/11/513352.html)
-- [全国首批首家！商汤大装置获Token工厂智算能力最高评级](https://www.qbitai.com/2026/11/513346.html)
-- [韦东奕再获大奖！攻克近140年数学难题，获两位院士共同提名](https://www.qbitai.com/2026/11/513320.html)
+- [200亿美元…史上最贵AI自媒体](https://www.qbitai.com/2026/11/513577.html)
+- [谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则](https://www.qbitai.com/2026/11/513555.html)
+- [刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开](https://www.qbitai.com/2026/11/513535.html)
+- [xAI联创张国栋戴自航创业，90天搓出互联网时光机](https://www.qbitai.com/2026/11/513507.html)
 
 **🤖 Hacker News 热门**
-- [Unkernel: Real Linux kernel, compiled to WebAssembly](https://unkernel.dev)
-- [Loom seamlessly combines weaving, knitting and braiding](https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding)
-- [Google's DeepCrossAttention achieves comparable model quality up to 3x faster](https://research.google/blog/supercharging-transformer-residual-connections/)
-- [The Balatro Timeline](https://localthunk.com/blog/balatro-timeline-3aarh)
-- [GPT 6.2 Astra Solves a Historical Mystery](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical)
+- [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks)
+- [Claude Code sabotage: preliminary benchmarking](https://xinyadu.github.io/blog/claude-code-sabotage.html)
+- [Computer Disease](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/)
+- [Physics Breakthrough Simulator](https://pages.ethanmdavidson.com/ai-physics-breakthrough)
+- [Silently degrading the model's capabilities IS sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063)
 
