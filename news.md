@@ -1,24 +1,24 @@
-### 📰 每日新闻聚合 - 2026-11-28
-> 生成时间: 17:55 (北京时间)
+### 📰 每日新闻聚合 - 2026-11-29
+> 生成时间: 08:19 (北京时间)
 
 **🌍 国际大事**
-- [Argentina's bid to stop Falklands oil drilling rejected](https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss)
-- [Dozens killed in Myanmar military strikes on wedding venue and school](https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss)
-- [Two staff killed in Israeli strike on Gaza medical clinic, MSF says](https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss)
-- [OpenAI counter-sues Apple over alleged theft of trade secrets](https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss)
-- [Dozens reported killed in series of Myanmar air attacks](https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss)
-- [Pakistan vs Sri Lanka: ACC Men’s Asia Cup Rising Stars 2026 – teams, start time](https://www.aljazeera.com/sports/2026/11/28/pakistan-vs-sri-lanka-acc-mens-asia-cup-rising-stars-2026-teams-start?traffic_source=rss)
+- [Israeli leadership rivals to hold critical talks to break election deadlock](https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss)
+- ['They just kept killing': Ex-president's murder trial to re-open memories of violent drug war](https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss)
+- [Polls open in Spanish general election](https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss)
+- [Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty](https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss)
+- [Pakistan A vs Sri Lanka A live: Rising Stars Asia Cup final](https://www.aljazeera.com/sports/liveblog/2026/11/29/pakistan-a-vs-sri-lanka-a-live-rising-stars-asia-cup-final?traffic_source=rss)
+- [Somali American Uber driver attacked in Minneapolis dies from injuries](https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss)
 
 **💻 科技前沿**
-- [200亿美元…史上最贵AI自媒体](https://www.qbitai.com/2026/11/513577.html)
-- [谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则](https://www.qbitai.com/2026/11/513555.html)
-- [刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开](https://www.qbitai.com/2026/11/513535.html)
-- [xAI联创张国栋戴自航创业，90天搓出互联网时光机](https://www.qbitai.com/2026/11/513507.html)
+- [腾讯AI赛马：WorkBuddy已立](https://www.qbitai.com/2026/11/513721.html)
+- [“AI股神”167页内部信曝光：A社之外，皆为输家](https://www.qbitai.com/2026/11/513695.html)
+- [机器人也有“三折叠”了！明年量产进家庭](https://www.qbitai.com/2026/11/513654.html)
+- [98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26](https://www.qbitai.com/2026/11/513642.html)
 
 **🤖 Hacker News 热门**
-- [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks)
-- [Claude Code sabotage: preliminary benchmarking](https://xinyadu.github.io/blog/claude-code-sabotage.html)
-- [Computer Disease](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/)
-- [Physics Breakthrough Simulator](https://pages.ethanmdavidson.com/ai-physics-breakthrough)
-- [Silently degrading the model's capabilities IS sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063)
+- [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/)
+- [FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have](https://arxiv.org/abs/2609.37693)
+- [Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf)
+- [People who refuse to let their gadgets die](https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874/)
+- [The importance of understanding what the fuck is going on](https://blog.jsbarretto.com/post/understanding)
 
