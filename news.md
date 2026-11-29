@@ -1,24 +1,24 @@
 ### 📰 每日新闻聚合 - 2026-11-29
-> 生成时间: 08:19 (北京时间)
+> 生成时间: 18:28 (北京时间)
 
 **🌍 国际大事**
-- [Israeli leadership rivals to hold critical talks to break election deadlock](https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss)
+- [Israeli leadership rivals discuss differences but no more talks planned, reports say](https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss)
 - ['They just kept killing': Ex-president's murder trial to re-open memories of violent drug war](https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss)
-- [Polls open in Spanish general election](https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss)
 - [Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty](https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss)
-- [Pakistan A vs Sri Lanka A live: Rising Stars Asia Cup final](https://www.aljazeera.com/sports/liveblog/2026/11/29/pakistan-a-vs-sri-lanka-a-live-rising-stars-asia-cup-final?traffic_source=rss)
-- [Somali American Uber driver attacked in Minneapolis dies from injuries](https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss)
+- [Switzerland votes to ease strict arms export rules](https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss)
+- [F1 champ Antonelli wins dramatic Qatar GP as debris dashes Russell’s hopes](https://www.aljazeera.com/sports/2026/11/29/f1-champ-antonelli-wins-dramatic-qatar-gp-as-debris-dashes-russells-hopes?traffic_source=rss)
+- [Sri Lanka A beat Pakistan A by one wicket to clinch Rising Stars Asia Cup](https://www.aljazeera.com/sports/2026/11/29/pakistan-a-vs-sri-lanka-a-rising-stars-asia-cup-final-match-result?traffic_source=rss)
 
 **💻 科技前沿**
+- [o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”](https://www.qbitai.com/2026/11/513767.html)
+- [无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力](https://www.qbitai.com/2026/11/513753.html)
 - [腾讯AI赛马：WorkBuddy已立](https://www.qbitai.com/2026/11/513721.html)
 - [“AI股神”167页内部信曝光：A社之外，皆为输家](https://www.qbitai.com/2026/11/513695.html)
-- [机器人也有“三折叠”了！明年量产进家庭](https://www.qbitai.com/2026/11/513654.html)
-- [98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26](https://www.qbitai.com/2026/11/513642.html)
 
 **🤖 Hacker News 热门**
-- [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/)
-- [FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have](https://arxiv.org/abs/2609.37693)
-- [Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf)
-- [People who refuse to let their gadgets die](https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874/)
-- [The importance of understanding what the fuck is going on](https://blog.jsbarretto.com/post/understanding)
+- [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425)
+- [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/)
+- [Microplastics in Household Dust](https://idw-online.de/en/news881452)
+- [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890)
+- [Nearly 2B credentials exposed in a publicly accessible database](https://www.expressvpn.com/research/2billion-credentials-exposed)
 
