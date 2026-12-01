@@ -1,24 +1,24 @@
-### 📰 每日新闻聚合 - 2026-11-30
-> 生成时间: 23:05 (北京时间)
+### 📰 每日新闻聚合 - 2026-12-01
+> 生成时间: 17:00 (北京时间)
 
 **🌍 国际大事**
-- [Spain's right wing seeks coalition as PM resigns as party leader over election loss](https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss)
-- [What Spain's election means for Europe](https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss)
-- [Ex-president Duterte pleads not guilty as his crimes against humanity trial opens](https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss)
-- [Estonia's border shutdown with Russia poses dilemma for families](https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss)
-- [Did Palestine just lose its staunchest supporter in Europe?](https://www.aljazeera.com/video/newsfeed/2026/11/30/did-palestine-just-lose-its-staunchest-supporter-in-europe?traffic_source=rss)
-- [See how World Cup stadium was transformed into a new venue](https://www.aljazeera.com/video/newsfeed/2026/11/30/see-how-world-cup-stadium-was-transformed-into-a-new-venue?traffic_source=rss)
+- [Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy](https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss)
+- [Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'](https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss)
+- [China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit](https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss)
+- [Modi government's bills to expand parliament clear first hurdle](https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss)
+- [Al Jazeera reporter takes cover from Russian drone](https://www.aljazeera.com/video/newsfeed/2026/12/1/aje-onl-nf_al-jazeera-reporter-takes-cover-from-russian-drone-011226?traffic_source=rss)
+- [Jensen Huang arrives on Capitol Hill for closed-door hearing](https://www.aljazeera.com/video/newsfeed/2026/12/1/jensen-huang-arrives-on-capitol-hill-for-closed-door-hearing?traffic_source=rss)
 
 **💻 科技前沿**
-- [请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕](https://www.qbitai.com/2026/11/513962.html)
-- [70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时](https://www.qbitai.com/2026/11/513919.html)
-- [百川智能携手国家超算济南中心助力山东医疗健康数智化升级](https://www.qbitai.com/2026/11/513915.html)
-- [从”万物智行”迈向”智生万身”!2027中国AIoT 产业年会探索AIoT 3.0破局新路径](https://www.qbitai.com/2026/11/513878.html)
+- [万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”](https://www.qbitai.com/2026/12/514312.html)
+- [让怪兽在游戏中跳“闪身步”，总共分几步？](https://www.qbitai.com/2026/12/514272.html)
+- [自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry](https://www.qbitai.com/2026/12/514239.html)
+- [阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片](https://www.qbitai.com/2026/12/514193.html)
 
 **🤖 Hacker News 热门**
-- [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/)
-- [Cryptanalytic result from Anthropic: paper title leaked](https://twitter.com/justalexoki/status/2127397764250456277)
-- [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver)
-- [Usb2shell: Root on Linux from a USB Plug-In](https://usb2shell.com/)
-- [Quantum Quasi-polynomial algorithms for lattice problems](https://scottaaronson.blog/?p=10405)
+- [Advent of Code 2026](https://adventofcode.com/2026)
+- [Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad](https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/)
+- [Micromorts – visualizing your chances of dying doing everyday activities](https://hugo0.com/micromorts)
+- [Cryptopocalypse](https://www.argmin.net/p/cryptopocalypse)
+- [Goals don't work. Rely on your values](https://adam.ci/train/goals-do-not-work/)
 
