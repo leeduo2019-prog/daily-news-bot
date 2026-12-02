@@ -1,24 +1,24 @@
-### 📰 每日新闻聚合 - 2026-12-01
-> 生成时间: 17:00 (北京时间)
+### 📰 每日新闻聚合 - 2026-12-02
+> 生成时间: 07:31 (北京时间)
 
 **🌍 国际大事**
-- [Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy](https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss)
-- [Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'](https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss)
-- [China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit](https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss)
-- [Modi government's bills to expand parliament clear first hurdle](https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss)
-- [Al Jazeera reporter takes cover from Russian drone](https://www.aljazeera.com/video/newsfeed/2026/12/1/aje-onl-nf_al-jazeera-reporter-takes-cover-from-russian-drone-011226?traffic_source=rss)
-- [Jensen Huang arrives on Capitol Hill for closed-door hearing](https://www.aljazeera.com/video/newsfeed/2026/12/1/jensen-huang-arrives-on-capitol-hill-for-closed-door-hearing?traffic_source=rss)
+- [Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal](https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss)
+- [Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine](https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss)
+- [China tested a new space-based weapon, Pentagon says](https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss)
+- [North Korea and China pledged closer ties in Kim's first state visit](https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss)
+- [Everyone can break the Middle East, but who can rebuild it?](https://www.aljazeera.com/opinions/2026/12/2/everyone-can-break-the-middle-east-but-who-can-rebuild-it?traffic_source=rss)
+- [Baghdad, Erbil reach agreement on three of four longstanding issues](https://www.aljazeera.com/news/2026/12/2/baghdad-erbil-reach-agreement-on-three-of-four-longstanding-issues?traffic_source=rss)
 
 **💻 科技前沿**
-- [万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”](https://www.qbitai.com/2026/12/514312.html)
-- [让怪兽在游戏中跳“闪身步”，总共分几步？](https://www.qbitai.com/2026/12/514272.html)
-- [自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry](https://www.qbitai.com/2026/12/514239.html)
-- [阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片](https://www.qbitai.com/2026/12/514193.html)
+- [OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型](https://www.qbitai.com/2026/12/514400.html)
+- [倒计时7天！一年一度的AI年度大戏，不要错过！](https://www.qbitai.com/2026/12/514391.html)
+- [蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿](https://www.qbitai.com/2026/12/514369.html)
+- [黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent](https://www.qbitai.com/2026/12/514331.html)
 
 **🤖 Hacker News 热门**
-- [Advent of Code 2026](https://adventofcode.com/2026)
-- [Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad](https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/)
-- [Micromorts – visualizing your chances of dying doing everyday activities](https://hugo0.com/micromorts)
-- [Cryptopocalypse](https://www.argmin.net/p/cryptopocalypse)
-- [Goals don't work. Rely on your values](https://adam.ci/train/goals-do-not-work/)
+- [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo)
+- [TinyGo 0.45.0 Released](https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0)
+- [Code-driven AI illustrations are more useful than images from image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)
+- [OpenMono: The open-source mono font](https://openmono.com/)
+- [Advent of Code 2026](https://adventofcode.com/)
 
