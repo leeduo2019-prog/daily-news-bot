@@ -1,24 +1,24 @@
 ### 📰 每日新闻聚合 - 2026-12-04
-> 生成时间: 01:44 (北京时间)
+> 生成时间: 18:39 (北京时间)
 
 **🌍 国际大事**
-- [Jensen Huang says AI chips were smuggled into China in bruising Senate hearing](https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss)
-- [Carney abandons 2030 climate target as his major projects bill advances](https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss)
-- [Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv](https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss)
-- [Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack](https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss)
-- [White House says Trump has issued 63 pardons and commutations](https://www.aljazeera.com/news/2026/12/4/white-house-says-trump-has-issued-63-pardons-and-commutations?traffic_source=rss)
-- [Can Ghana turn its raw commodities into industrial wealth?](https://www.aljazeera.com/news/2026/12/4/can-ghana-turn-its-raw-commodities-into-industrial-wealth?traffic_source=rss)
+- [Five killed in explosion at Russian nuclear centre, officials say](https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss)
+- [Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress](https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss)
+- [Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder](https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss)
+- [Russia's claims of Burnham-Macron call 'a new low', say UK and France](https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss)
+- [Ukraine’s Western allies vow tougher clampdown on Russia’s ‘shadow fleet’](https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss)
+- [Israeli army kills at least four people near southern Syria buffer zone](https://www.aljazeera.com/news/2026/12/4/israeli-army-kills-at-least-four-people-near-southern-syria-buffer-zone?traffic_source=rss)
 
 **💻 科技前沿**
-- [Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破](https://www.qbitai.com/2026/12/514860.html)
-- [顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄](https://www.qbitai.com/2026/12/514845.html)
-- [小鹏用世界模型搭建了一座虚拟城市：有时空记忆](https://www.qbitai.com/2026/12/514773.html)
-- [即梦再上SOTA模型！SeedAudio 1.5你把电影录音棚塞进模型里了吧…](https://www.qbitai.com/2026/12/514731.html)
+- [奥特曼马斯克握手言和！Grok Build重获全系GPT-6](https://www.qbitai.com/2026/12/515018.html)
+- [豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样](https://www.qbitai.com/2026/12/514978.html)
+- [SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇](https://www.qbitai.com/2026/12/514970.html)
+- [面壁智能周树峰：密度定律推动智能从云端走向端侧](https://www.qbitai.com/2026/12/514935.html)
 
 **🤖 Hacker News 热门**
-- [NixOS 26.11](https://nixos.org/blog/announcements/2026/nixos-2611/)
-- [Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090)
-- [How Far Behind Are Open-Weight Models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html)
-- [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone)
-- [Post-quantum key exchange in Tailscale v1.106](https://tailscale.com/blog/pqc-key-exchange)
+- [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html)
+- [Anthropic's Claude Still Falls for Old Jailbreak Exploits](https://spectrum.ieee.org/anthropic-ipo-security)
+- [CleanYourTV: Remove Ads and Bloat from Android TV and Google TV](https://cleanyour.tv)
+- [Icewind Dale](https://www.filfre.net/2026/12/icewind-dale/)
+- [Rare books destroyed in freakish truck crash, upending Oakland man's future](https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/)
 
