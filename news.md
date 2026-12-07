@@ -1,24 +1,24 @@
 ### 📰 每日新闻聚合 - 2026-12-07
-> 生成时间: 09:26 (北京时间)
+> 生成时间: 23:32 (北京时间)
 
 **🌍 国际大事**
-- [Eisenkot says he has formed a government to replace Netanyahu as Israeli PM](https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss)
-- [Zelensky warns UK that Russia 'hates you'](https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss)
-- [Fighter jet downed near Hormuz was 'friendly fire' incident, US military says](https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss)
-- [New 23-hour-a-day Wall Street trading kicks off in Asia](https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss)
-- [HRW accuses UAE of training Colombian fighters in Sudan: What we know](https://www.aljazeera.com/news/2026/12/7/hrw-accuses-uae-of-training-colombian-fighters-in-sudan-what-we-know?traffic_source=rss)
-- [‘Eisenkot’s new government will be more stable than people think’](https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkots-new-government-will-be-more-stable-than-people?traffic_source=rss)
+- [Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM](https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss)
+- [Eisenkot's plan could make him Israel's next PM - but it's a gamble](https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss)
+- [Nvidia shares fall further as Huang's affair delays financial filing](https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss)
+- [Belgian murderer swaps clothes with daughter to escape prison](https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss)
+- [Trump threatens Ukraine aid, military shift over budget row with Democrats](https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss)
+- [What does Chuck Schumer’s retirement in 2028 mean for Democrats?](https://www.aljazeera.com/news/2026/12/7/what-does-chuck-schumers-retirement-in-2028-mean-for-democrats?traffic_source=rss)
 
 **💻 科技前沿**
+- [高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？](https://www.qbitai.com/2026/12/515849.html)
+- [一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机](https://www.qbitai.com/2026/12/515845.html)
 - [评测，正在成为端侧AI的“最后一公里”](https://www.qbitai.com/2026/12/515814.html)
 - [无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化](https://www.qbitai.com/2026/12/515803.html)
-- [就在周三！MEET2027就要来了！](https://www.qbitai.com/2026/12/515731.html)
-- [中国电信的285B大模型正式发布！我们一口气测了7个场景](https://www.qbitai.com/2026/12/515753.html)
 
 **🤖 Hacker News 热门**
-- [Hardware design rules you should never break](https://predictabledesigns.com/hardware-design-rules-never-break/)
-- [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en)
-- [Anonymous Lean proof of resolution of singularities](https://www.math.ias.edu/~bhatt/resolutions/index.html)
-- [I spent $715 trying to claim the Pangram bounty using the LessWrong corpus](https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the)
-- [Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>](https://chetaslua.github.io/pelican-ride/)
+- [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3)
+- [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828)
+- [21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/)
+- [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2)
+- [They are vibecoding in the field](https://fig.blue/posts/they-are-vibecoding-in-the-field/)
 
