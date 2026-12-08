@@ -1,24 +1,24 @@
-### 📰 每日新闻聚合 - 2026-12-07
-> 生成时间: 23:32 (北京时间)
+### 📰 每日新闻聚合 - 2026-12-08
+> 生成时间: 11:38 (北京时间)
 
 **🌍 国际大事**
-- [Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM](https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss)
-- [Eisenkot's plan could make him Israel's next PM - but it's a gamble](https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss)
-- [Nvidia shares fall further as Huang's affair delays financial filing](https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss)
-- [Belgian murderer swaps clothes with daughter to escape prison](https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss)
-- [Trump threatens Ukraine aid, military shift over budget row with Democrats](https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss)
-- [What does Chuck Schumer’s retirement in 2028 mean for Democrats?](https://www.aljazeera.com/news/2026/12/7/what-does-chuck-schumers-retirement-in-2028-mean-for-democrats?traffic_source=rss)
+- [German far-right AfD close to power as eastern state MPs hold pivotal vote](https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss)
+- [Two years after Assad, optimism gives way to realism in Syria](https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss)
+- [Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down](https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss)
+- [Nvidia made 'non-public' agreement with China, top lawyer tells Congress](https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss)
+- [AfD loses first vote to put far-right party in control of German state](https://www.aljazeera.com/news/2026/12/8/afd-loses-first-vote-to-put-far-right-party-in-control-of-german-state?traffic_source=rss)
+- [How Israel’s ultra-Orthodox parties hold spotlight in new government](https://www.aljazeera.com/video/newsfeed/2026/12/8/how-israels-ultra-orthodox-parties-hold-spotlight-in-new-government?traffic_source=rss)
 
 **💻 科技前沿**
-- [高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？](https://www.qbitai.com/2026/12/515849.html)
-- [一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机](https://www.qbitai.com/2026/12/515845.html)
-- [评测，正在成为端侧AI的“最后一公里”](https://www.qbitai.com/2026/12/515814.html)
-- [无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化](https://www.qbitai.com/2026/12/515803.html)
+- [芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件](https://www.qbitai.com/2026/12/515980.html)
+- [GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了](https://www.qbitai.com/2026/12/515954.html)
+- [当算力狂奔，谁来调度数据中心的”算电热冷”？](https://www.qbitai.com/2026/12/515936.html)
+- [阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发](https://www.qbitai.com/2026/12/515917.html)
 
 **🤖 Hacker News 热门**
-- [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3)
+- [Ten years ago I asked HN for help](https://news.ycombinator.com/item?id=50805617)
 - [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828)
-- [21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/)
-- [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2)
-- [They are vibecoding in the field](https://fig.blue/posts/they-are-vibecoding-in-the-field/)
+- [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3)
+- [Jeveration: A frozen vision-language model –> 512 px image as one decision](https://carol-lyh.github.io/Jeveration/)
+- [Ask HN: Is learning a waste of time?](https://news.ycombinator.com/item?id=50797973)
 
