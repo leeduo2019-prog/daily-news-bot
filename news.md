@@ -1,24 +1,24 @@
-### 📰 每日新闻聚合 - 2026-12-08
-> 生成时间: 21:42 (北京时间)
+### 📰 每日新闻聚合 - 2026-12-09
+> 生成时间: 12:20 (北京时间)
 
 **🌍 国际大事**
-- [World on borrowed time with AI safety, Microsoft warns](https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss)
-- [Far right takes power in German state for first time since World War Two](https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss)
-- [Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China](https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss)
-- [Batman and Daredevil comic book author Frank Miller dies at 69](https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss)
-- [Why France is betting billions on nuclear power amid Europe’s energy crisis](https://www.aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis?traffic_source=rss)
-- [French government faces no-confidence vote over budget provision](https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision?traffic_source=rss)
+- [Iran in public shutdown over flu outbreak and gas shortages](https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss)
+- [Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say](https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss)
+- [Flights cancelled across Japan after outage hits travel software firm Amadeus](https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss)
+- [Anthropic tries to block Claude AI from being used to crack security systems](https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss)
+- [Israel’s Knesset overturns Netanyahu’s judicial reforms](https://www.aljazeera.com/news/2026/12/9/israels-knesset-overturns-netanyahus-judicial-reforms?traffic_source=rss)
+- [Beirut roads reopen after ninth and largest day of Hezbollah protests](https://www.aljazeera.com/news/2026/12/9/beirut-roads-reopen-after-ninth-and-largest-day-of-hezbollah-protests?traffic_source=rss)
 
 **💻 科技前沿**
-- [全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜](https://www.qbitai.com/2026/12/516051.html)
-- [打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版](https://www.qbitai.com/2026/12/516032.html)
-- [倒计时1天！明天一起MEET2027！](https://www.qbitai.com/2026/12/515992.html)
-- [芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件](https://www.qbitai.com/2026/12/515980.html)
+- [AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027](https://www.qbitai.com/2026/12/516191.html)
+- [暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体](https://www.qbitai.com/2026/12/516185.html)
+- [浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕](https://www.qbitai.com/2026/12/516163.html)
+- [信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内](https://www.qbitai.com/2026/12/516148.html)
 
 **🤖 Hacker News 热门**
+- [Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal)
+- [Kodak Revives Microfilm for Long-Term Records Preservation](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/)
 - [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)
-- [After the Lead Detonation in Iowa](https://www.science.org/content/blog-post/after-lead-detonation-iowa)
-- [Vega](https://www.nianticspatial.com/blog/vega)
-- [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end)
-- [State of AI, 2026](https://openrouter.ai/state-of-ai/2026)
+- [The 10 Levels of Shader Math](https://fragcoord.xyz/t/tf1bv2g5)
+- [Ask HN: What are the best resources/examples for writing well](https://news.ycombinator.com/item?id=50820868)
 
