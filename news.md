@@ -1,13 +1,13 @@
 ### 📰 每日新闻聚合 - 2026-12-10
-> 生成时间: 00:33 (北京时间)
+> 生成时间: 15:01 (北京时间)
 
 **🌍 国际大事**
-- [Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party](https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss)
-- [Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support](https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss)
-- [Federal Reserve hikes US interest rate and signals further rises likely in 2027](https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss)
-- [Iran in public shutdown over flu outbreak and gas shortages](https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss)
-- [Who are the foreign military contractors operating in eastern DRC?](https://www.aljazeera.com/news/2026/12/10/who-are-the-foreign-military-contractors-operating-in-eastern-drc?traffic_source=rss)
-- [Iran war live: Rubio says economic pressure against Iran will continue](https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss)
+- [FBI Director Kash Patel made unannounced Russia visit, US confirms](https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss)
+- [Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed](https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss)
+- [New York City Mayor Mamdani apologised for response to subway attack, community leaders say](https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss)
+- [Data of 1.7 million passengers stolen in Singapore Changi airport hack](https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss)
+- [Swedish academic deported by France, rejected by the UK: ‘It’s ridiculous’](https://www.aljazeera.com/news/2026/12/10/swedish-academic-deported-by-france-rejected-by-the-uk-its-ridiculous?traffic_source=rss)
+- [Why has Egypt raised petrol prices by 10 percent again?](https://www.aljazeera.com/news/2026/12/10/why-has-egypt-raised-petrol-prices-by-10-percent-again?traffic_source=rss)
 
 **💻 科技前沿**
 - [国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！](https://www.qbitai.com/2026/12/516225.html)
@@ -16,9 +16,9 @@
 - [暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体](https://www.qbitai.com/2026/12/516185.html)
 
 **🤖 Hacker News 热门**
-- [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/)
-- [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/)
-- [After Oakland installed classroom air purifiers, kids missed less school](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/)
-- [Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/)
-- [.NET Framework flaw lets unauthenticated attackers run code](https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce)
+- [GitHub Sponsors took a $1k fee on a $1k donation](https://hyperknot.com/blog/github-sponsors-fee-bug/)
+- [Danish nonprofit Facebook alternative passed its two-year user goal in two days](https://maccus.fr/en/theta-danish-social-network/)
+- [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)
+- [Cloudflare's forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
+- [AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)
 
