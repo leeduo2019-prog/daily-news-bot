@@ -1,24 +1,24 @@
-### 📰 每日新闻聚合 - 2026-12-12
-> 生成时间: 15:20 (北京时间)
+### 📰 每日新闻聚合 - 2026-12-13
+> 生成时间: 01:46 (北京时间)
 
 **🌍 国际大事**
+- [Blast at Serbia explosives factory kills 11 and injures more than 1,700](https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss)
 - ['It's a catastrophe': Moment blast rips through Serbia explosives factory](https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss)
-- [One person killed in 'targeted attack on Muslim community' at Milwaukee mosque](https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss)
-- [Gaza doctors save baby delivered from mother killed in Israeli air strike](https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss)
-- [Ryanair and Jet2 hit by data breach on 575,000 passengers](https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss)
-- [Gaza doctors deliver baby after Israeli strike kills pregnant mother](https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss)
-- [Jerusalem Daily: Netanyahu calls himself ‘Israel’s next Prime Minister’](https://www.aljazeera.com/video/newsfeed/2026/12/12/jerusalem-daily-netanyahu-calls-himself-israels-next-prime?traffic_source=rss)
+- [Serbia explosion survivors describe waking to screams and blasts rocking homes](https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss)
+- [Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US](https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss)
+- [Kick bans violent extremism, so how was a mosque attack livestreamed?](https://www.aljazeera.com/video/newsfeed/2026/12/13/kick-bans-violent-extremism-so-how-was-a-mosque-attack-livestreamed?traffic_source=rss)
+- [Tommy Robinson holds Christmas rally ahead of sentencing](https://www.aljazeera.com/video/newsfeed/2026/12/13/tommy-robinson-holds-christmas-rally-ahead-of-sentencing?traffic_source=rss)
 
 **💻 科技前沿**
-- [谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的](https://www.qbitai.com/2026/12/516661.html)
-- [刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜](https://www.qbitai.com/2026/12/516571.html)
-- [MiniMax还有高手！内部模型MIM，今起向科研机构分级开放](https://www.qbitai.com/2026/12/516558.html)
-- [网易有道CEO周枫：2026 年终观察——生产力 AI 的起点](https://www.qbitai.com/2026/12/516554.html)
+- [Qwen-SVG离大谱，连声音都能Coding了](https://www.qbitai.com/2026/12/516721.html)
+- [通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027](https://www.qbitai.com/2026/12/516713.html)
+- [听懂，正在成为端侧智能的“第一瓶颈”](https://www.qbitai.com/2026/12/516705.html)
+- [京东这个Personal Agent，已经进化到替我尽孝了](https://www.qbitai.com/2026/12/516677.html)
 
 **🤖 Hacker News 热门**
-- [Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent](https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups)
-- [Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/)
-- [What the Old Internet Was and Why It Was Better](https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html)
-- [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
-- [Phosphor3D (rendering 3D in HTML5 like it's 1996)](https://engineersneedart.com/blog/phosphor/phosphor.html)
+- [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)
+- [OpenAI's proof of the Extended Riemann Hypothesis passes lean checks](https://math.mit.edu/~drew/erh/)
+- [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
+- [Installing PWA just became way easier](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/)
+- [Zinc: An OCaml Bytecode CPU on FPGA](https://www.tunbury.org/2026/12/02/zinc-fpga/)
 
