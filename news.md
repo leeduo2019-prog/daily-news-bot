@@ -1,13 +1,13 @@
 ### 📰 每日新闻聚合 - 2026-12-13
-> 生成时间: 01:46 (北京时间)
+> 生成时间: 14:08 (北京时间)
 
 **🌍 国际大事**
-- [Blast at Serbia explosives factory kills 11 and injures more than 1,700](https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss)
-- ['It's a catastrophe': Moment blast rips through Serbia explosives factory](https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss)
-- [Serbia explosion survivors describe waking to screams and blasts rocking homes](https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss)
+- [Smoke rises from site of Serbia blast as cause remains unclear](https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss)
+- [What we know about the deadly Serbia factory blast](https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss)
 - [Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US](https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss)
-- [Kick bans violent extremism, so how was a mosque attack livestreamed?](https://www.aljazeera.com/video/newsfeed/2026/12/13/kick-bans-violent-extremism-so-how-was-a-mosque-attack-livestreamed?traffic_source=rss)
-- [Tommy Robinson holds Christmas rally ahead of sentencing](https://www.aljazeera.com/video/newsfeed/2026/12/13/tommy-robinson-holds-christmas-rally-ahead-of-sentencing?traffic_source=rss)
+- [Canada and India will cut or eliminate most bilateral tariffs, Carney says](https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss)
+- [Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies](https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies?traffic_source=rss)
+- [Residents remain in shock after Serbia’s Baric explosion](https://www.aljazeera.com/video/newsfeed/2026/12/13/residents-remain-in-shock-after-serbias-baric-explosion?traffic_source=rss)
 
 **💻 科技前沿**
 - [Qwen-SVG离大谱，连声音都能Coding了](https://www.qbitai.com/2026/12/516721.html)
@@ -16,9 +16,9 @@
 - [京东这个Personal Agent，已经进化到替我尽孝了](https://www.qbitai.com/2026/12/516677.html)
 
 **🤖 Hacker News 热门**
-- [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)
-- [OpenAI's proof of the Extended Riemann Hypothesis passes lean checks](https://math.mit.edu/~drew/erh/)
-- [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
-- [Installing PWA just became way easier](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/)
-- [Zinc: An OCaml Bytecode CPU on FPGA](https://www.tunbury.org/2026/12/02/zinc-fpga/)
+- [Disappearing White Christmas](https://www.adriankrebs.ch/blog/white-christmas/)
+- [Apple's password reset is offline with error 503](https://iforgot.apple.com/)
+- [Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798)
+- [Engineered fabric cools skin by up to 12°C in extreme heat](https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat)
+- [As medical bills crush Americans, healthcare CEOs take home $4.3B](https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/)
 
