@@ -1,24 +1,24 @@
 ### 📰 每日新闻聚合 - 2026-12-14
-> 生成时间: 01:32 (北京时间)
+> 生成时间: 15:16 (北京时间)
 
 **🌍 国际大事**
-- [Serbia explosion death toll rises to 14 as thousands still displaced](https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss)
-- [Smoke rises from site of Serbia blast as cause remains unclear](https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss)
-- [A year on from Bondi shooting, a divided Australia looks for hope](https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss)
-- [Republicans win last two House seats of midterms following Louisiana runoffs](https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss)
-- [Democrats announce Philadelphia as pick for 2028 presidential convention](https://www.aljazeera.com/news/2026/12/14/democrats-announce-philadelphia-as-pick-for-2028-presidential-convention?traffic_source=rss)
-- [Australia remembers Bondi Beach mass shooting a year after tragedy](https://www.aljazeera.com/news/2026/12/14/australia-remembers-bondi-beach-mass-shooting-a-year-after-tragedy?traffic_source=rss)
+- [China earthquake kills 61 as rescuers search for survivors in freezing weather](https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss)
+- [Israel's new cabinet approves inquiry into 7 October 2023 attack](https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss)
+- [Burnham says he will call out Putin if he joins G20 via video](https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss)
+- [Race to find survivors as dozens feared trapped in India coal mine](https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss)
+- [France’s Greens back Mélenchon: Can they reshape the 2027 presidential race?](https://www.aljazeera.com/news/2026/12/14/frances-greens-back-melenchon-can-they-reshape-the-2027-presidential-race?traffic_source=rss)
+- [After Milwaukee: Why censoring violent manifestos can stop copycat attacks](https://www.aljazeera.com/news-analysis/2026/12/14/after-milwaukee-censoring-violent-manifestos-could-stop-copycat-attacks?traffic_source=rss)
 
 **💻 科技前沿**
-- [2026年度AI十大趋势发布｜量子位智库](https://www.qbitai.com/2026/12/516918.html)
-- [经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027](https://www.qbitai.com/2026/12/516805.html)
-- [采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027](https://www.qbitai.com/2026/12/516849.html)
-- [OpenAI证明π与e代数独立，只用21页](https://www.qbitai.com/2026/12/516837.html)
+- [2万+大学生涌入CANN开源社区搞开发](https://www.qbitai.com/2026/12/517230.html)
+- [00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力](https://www.qbitai.com/2026/12/517224.html)
+- [蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027](https://www.qbitai.com/2026/12/517194.html)
+- [百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山](https://www.qbitai.com/2026/12/517193.html)
 
 **🤖 Hacker News 热门**
-- [Why I Am Leaving Canonical](https://vurt.org/articles/leaving-canonical/)
-- [Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release](https://gravitylinux.org/blog/m4-release/)
-- [CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key](https://nvd.nist.gov/vuln/detail/cve-2026-146431)
-- [Ask HN: What are you working on? (December 2026)](https://news.ycombinator.com/item?id=50880426)
-- [Ancient DNA shows no sign of modern dog breeds until the Middle Ages](https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/)
+- [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)
+- [GitHub Sponsors is still not paying thousands of dollars to open source devs](https://tadhglewis.dev/github-sponsors-not-paid/)
+- [HashiCorp HCP Terraform is still down after the weekend](https://status.hashicorp.com)
+- [Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log](https://github.com/google-antigravity/antigravity-cli/issues/1641)
+- [Radio ga ga replaces screens with analog dials and e-ink display for AI audio](https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/)
 
