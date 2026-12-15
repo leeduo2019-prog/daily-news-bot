@@ -1,13 +1,13 @@
-### 📰 每日新闻聚合 - 2026-12-14
-> 生成时间: 15:16 (北京时间)
+### 📰 每日新闻聚合 - 2026-12-15
+> 生成时间: 07:16 (北京时间)
 
 **🌍 国际大事**
-- [China earthquake kills 61 as rescuers search for survivors in freezing weather](https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss)
-- [Israel's new cabinet approves inquiry into 7 October 2023 attack](https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss)
-- [Burnham says he will call out Putin if he joins G20 via video](https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss)
-- [Race to find survivors as dozens feared trapped in India coal mine](https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss)
-- [France’s Greens back Mélenchon: Can they reshape the 2027 presidential race?](https://www.aljazeera.com/news/2026/12/14/frances-greens-back-melenchon-can-they-reshape-the-2027-presidential-race?traffic_source=rss)
-- [After Milwaukee: Why censoring violent manifestos can stop copycat attacks](https://www.aljazeera.com/news-analysis/2026/12/14/after-milwaukee-censoring-violent-manifestos-could-stop-copycat-attacks?traffic_source=rss)
+- [Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20](https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss)
+- [US signs trade deals with Vietnam and India at G20](https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss)
+- [Diplomacy and Trump branding collide at G20 summit](https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss)
+- [Billionaire Warren Buffett leaves millions for longtime employees](https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss)
+- [Moise Kouame and Lleyton Hewitt’s son Cruz handed Australian Open wildcards](https://www.aljazeera.com/sports/2026/12/15/moise-kouame-and-lleyton-hewitts-son-cruz-handed-australian-open-wildcards?traffic_source=rss)
+- [Mamdani vows justice after not guilty plea in subway killing](https://www.aljazeera.com/video/newsfeed/2026/12/15/mamdani-vows-justice-after-not-guilty-plea-in-subway-killing?traffic_source=rss)
 
 **💻 科技前沿**
 - [2万+大学生涌入CANN开源社区搞开发](https://www.qbitai.com/2026/12/517230.html)
@@ -16,9 +16,9 @@
 - [百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山](https://www.qbitai.com/2026/12/517193.html)
 
 **🤖 Hacker News 热门**
+- [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
+- [Skydive](https://openai.com/index/meet-skydive/)
 - [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)
-- [GitHub Sponsors is still not paying thousands of dollars to open source devs](https://tadhglewis.dev/github-sponsors-not-paid/)
-- [HashiCorp HCP Terraform is still down after the weekend](https://status.hashicorp.com)
-- [Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log](https://github.com/google-antigravity/antigravity-cli/issues/1641)
-- [Radio ga ga replaces screens with analog dials and e-ink display for AI audio](https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/)
+- [Qualcomm builds its next flagship phone chip like a laptop processor](https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html)
+- [How to get P-384 certificates from Let's Encrypt](https://sslboard.com/blog/p384-certificates-lets-encrypt.md/)
 
