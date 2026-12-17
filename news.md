@@ -1,13 +1,13 @@
-### 📰 每日新闻聚合 - 2026-12-16
-> 生成时间: 19:45 (北京时间)
+### 📰 每日新闻聚合 - 2026-12-17
+> 生成时间: 06:52 (北京时间)
 
 **🌍 国际大事**
-- [Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says](https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss)
+- [Trump vetoes Epstein files bill minutes before deadline](https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss)
+- [Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says](https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss)
 - [US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap](https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss)
-- [US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case](https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss)
-- [France's National Rally criticised over plan to attend tribute to Auschwitz survivor](https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss)
-- [Conjoined babies die as Israeli restrictions delay Gaza evacuation](https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss)
-- [Veto, sign or stay silent? Trump faces deadline on new Epstein legislation](https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation?traffic_source=rss)
+- [Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal](https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss)
+- [Tunisia is in revolt again, but this time it is different](https://www.aljazeera.com/opinions/2026/12/17/tunisia-is-in-revolt-again-but-this-time-it-is-different?traffic_source=rss)
+- [Where does Maduro’s trial stand, and is he immune from US prosecution?](https://www.aljazeera.com/news/2026/12/17/where-does-maduros-trial-stand-and-is-he-immune-from-us-prosecution?traffic_source=rss)
 
 **💻 科技前沿**
 - [李连杰，已经在用Seedance 2.6了！](https://www.qbitai.com/2026/12/517567.html)
@@ -16,9 +16,9 @@
 - [AI迈向持续在线，模思智能发布MOSS-Live 1.1](https://www.qbitai.com/2026/12/517531.html)
 
 **🤖 Hacker News 热门**
-- [The End of Anna's Archive](https://annas-archive.gl/)
-- [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
-- [Micron and Apple expand partnership with American-made memory](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
-- [Toronto approves one-year data centre moratorium](https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/)
-- [AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding/)
+- [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980)
+- [The end of Anna's Archive](https://annas-archive.gl/)
+- [Condemn Alpöge and Anthropic's anti-scientific behavior](https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/)
+- [Own Your Phone](https://www.ownyourphone.org/)
+- [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214)
 
