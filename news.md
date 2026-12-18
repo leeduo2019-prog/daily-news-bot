@@ -1,13 +1,13 @@
 ### 📰 每日新闻聚合 - 2026-12-18
-> 生成时间: 06:15 (北京时间)
+> 生成时间: 16:02 (北京时间)
 
 **🌍 国际大事**
-- [Trump says he has 'nothing to hide' after Congress overrides Epstein files veto](https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss)
-- [Board of Peace and Cairo sign deal to train new Gaza police force in Egypt](https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss)
-- [US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing](https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss)
-- ['Chaos phase of cyber security is here' - how one AI tool is supercharging hacking](https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss)
-- [How much can a stadium change in 50 years?](https://www.aljazeera.com/video/newsfeed/2026/12/18/how-much-can-a-stadium-change-in-50-years?traffic_source=rss)
-- [Hundreds left homeless by deadly flooding in Tanzania’s Dar es Salaam](https://www.aljazeera.com/video/newsfeed/2026/12/18/hundreds-left-homeless-by-deadly-flooding-in-tanzanias-dar-es-salaam?traffic_source=rss)
+- [Ukraine strikes Russian bridge to Crimea, Russia says](https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss)
+- [Justin Timberlake tells documentary he was abused as a toddler](https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss)
+- [German states back commission to assess possible ban on far-right AfD](https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss)
+- [Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says](https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss)
+- [Argentine lawmaker tears UK flag during Falklands debate](https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss)
+- [WHO chief urges end to conflict complicating Congo’s bid to beat Ebola](https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss)
 
 **💻 科技前沿**
 - [推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API](https://www.qbitai.com/2026/12/517829.html)
@@ -16,9 +16,9 @@
 - [迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径](https://www.qbitai.com/2026/12/517786.html)
 
 **🤖 Hacker News 热门**
-- [The Hacker News community in your city](https://meet.hn)
-- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)
-- [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)
-- [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup)
-- [Gmail "Send as" for third-party accounts is staying](https://support.google.com/mail/answer/17101213?hl=en)
+- [Long Live Anna's Archive](https://murugappan.com/long-live-annas-archive/)
+- [Contabo got pwned. How bad is it? They'd like to know too](https://chalmovsky.com/posts/contabo)
+- [Astra 6.3 solves the mystery of blues guitarist Robert Johnson](https://jessewaites.com/blog/post/robert-johnson)
+- [Using Apple's foundation models in Wolfram Language sessions](https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659)
+- [IP address retention by ISPs approved in Germany](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328)
 
